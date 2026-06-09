@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data files — never commit data to version control
+netflix_titles.csv
+*.duckdb
+*.duckdb.wal
+*.DS_Store
